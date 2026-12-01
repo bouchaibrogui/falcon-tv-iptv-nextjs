@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 56" width="380" height="56" role="img" aria-label="Falcon TV IPTV logo">
+  <defs>
+    <linearGradient id="wing1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="wing2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <!-- Falcon wing mark: four swept feathers -->
+  <g>
+    <path d="M6 13 L46 5 L50 11 L10 19 Z" fill="url(#wing1)"/>
+    <path d="M8 23 L44 15 L48 21 L12 29 Z" fill="url(#wing2)"/>
+    <path d="M10 33 L40 25 L44 31 L14 39 Z" fill="#475569"/>
+    <path d="M12 43 L34 35 L38 41 L16 48 Z" fill="#ffa51f"/>
+    <circle cx="48" cy="8" r="2.4" fill="#ffa51f"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="60" y="36" font-family="Inter, system-ui, sans-serif" font-size="25" font-weight="800" letter-spacing="1" fill="#0f172a">FALCON TV</text>
+  <text x="238" y="36" font-family="Inter, system-ui, sans-serif" font-size="25" font-weight="800" letter-spacing="1" fill="#ffa51f">IPTV</text>
+</svg>
